@@ -65,6 +65,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 - [AssetFeed](https://assetfeed.com/mcp) - Tracks what finance and crypto sources say about assets, with market data for crypto, stocks, ETFs, forex and commodities through a remote MCP server.
 - [ClearTrace](https://cleartracedata.com/) - Free DEX execution-quality benchmarks (slippage, revert rates, MEV sandwich exposure) and volume attribution across ETH, Base, Arbitrum, and Optimism, with a keyless API and open dataset.
+- [CryptoKeyhole](https://cryptokeyhole.com/) - On-chain and market analytics for BTC, ETH and more, with a keyless API and on-chain metrics calculated from its own full nodes.
 - [CryptoPanic](https://cryptopanic.com/) - News aggregator with real-time updates, sentiment analysis, and market impact tracking.
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
