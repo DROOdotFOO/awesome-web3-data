@@ -51,6 +51,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ### Data Visualization & Exploration
 
 - [Allium](https://www.allium.so/) - Accurate, fast, simple blockchain data.
+- [Bloopa](https://bloopa.net) - Live bubble chart of the top 1,000 crypto assets using CoinGecko data, with token unlock and staking views.
 - [Bubble Maps](https://bubblemaps.io/) - Interactive maps for exploring blockchain data.
 - [Chainbase](https://chainbase.com/) - SQL-based multi-chain data platform with APIs for building analytics.
 - [Cielo Finance](https://cielo.finance/) - On-chain activity tracker and breakout wallet discovery.
