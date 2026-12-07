@@ -105,6 +105,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [MadeOnSol](https://madeonsol.com/api-docs) - REST and WebSocket APIs for wallet activity, token deployer history, and DEX trades on Solana and Robinhood Chain.
 - [Melega Space](https://www.melega.space/developers) - Public beta read API with project discovery and DEX market observations.
 - [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
+- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - Keyless BNB Chain Testnet perpetual market data over OpenAPI 3.1 and remote Streamable HTTP MCP servers with 48 and 50 tools, serving Pyth quotes, funding rates, open interest, and liquidity pool stats across BTC, ETH, and 24/7 XAU gold markets.
 - [Sharpe](https://www.sharpe.ai/docs/api-reference) - Crypto market data API for funding rates, futures, options, arbitrage, narratives, ecosystems, news, and exchange listings.
 - [Space and Time](https://spaceandtime.io/) - Decentralized data warehouse with ZK-based Proof-of-SQL for verifiable queries.
 - [Tickerz](https://tickerz.com/docs) - Daily on-chain activity indexes (pump.fun launches on Solana, x402 paid calls on Base) with a free JSON API and an MCP server.
