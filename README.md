@@ -64,6 +64,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ### Market Intelligence & Analysis
 
 - [AssetFeed](https://assetfeed.com/mcp) - Tracks what finance and crypto sources say about assets, with market data for crypto, stocks, ETFs, forex and commodities through a remote MCP server.
+- [AutoCat](https://autocatsol.com/) - Solana analytics desk for token risk: rug check, first-slot bundle and wallet-cluster analysis, deployer exit tracking, and whale sell impact in the browser, with no sign-up.
 - [ClearTrace](https://cleartracedata.com/) - Free DEX execution-quality benchmarks (slippage, revert rates, MEV sandwich exposure) and volume attribution across ETH, Base, Arbitrum, and Optimism, with a keyless API and open dataset.
 - [CryptoPanic](https://cryptopanic.com/) - News aggregator with real-time updates, sentiment analysis, and market impact tracking.
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
