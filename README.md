@@ -31,10 +31,12 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Blockchair](https://blockchair.com/) - Multi-chain explorer supporting Bitcoin, ETH, and 40+ blockchains with advanced search and filtering.
 - [Blockscout](https://blockscout.com/) - Open-source blockchain explorer for ETH and EVM-based networks.
 - [BscScan](https://bscscan.com/) - Binance Smart Chain block explorer.
+- [checktxid](https://checktxid.com/) - Plain-English status for any transaction ID on 50+ networks (auto-detects the chain), plus a free JSON API.
 - [Etherscan](https://etherscan.io/) - ETH block explorer and analytics platform.
 - [mempool.space](https://mempool.space/) - Open-source Bitcoin mempool visualizer and block explorer with REST and WebSocket APIs.
 - [Mintscan](https://mintscan.io) - Cosmos ecosystem explorer.
 - [PolygonScan](https://polygonscan.com/) - Polygon block explorer.
+- [XRPL.to](https://xrpl.to/) - XRP Ledger token explorer: prices, holders, DEX and AMM trades, NFTs and accounts, with a free REST and WebSocket API.
 
 ### Dashboards & Portfolio Trackers
 
@@ -52,7 +54,6 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Bubble Maps](https://bubblemaps.io/) - Interactive maps for exploring blockchain data.
 - [Chainbase](https://chainbase.com/) - SQL-based multi-chain data platform with APIs for building analytics.
 - [Cielo Finance](https://cielo.finance/) - On-chain activity tracker and breakout wallet discovery.
-- [CoinVerum](https://coinverum.com/) - ETH mainnet DEX analytics for on-chain prices, liquidity, volume, trades, and active addresses.
 - [DefiLlama](https://defillama.com/) - Open DeFi TVL aggregator with customizable charts, metrics, and protocol comparisons.
 - [ETH Gas Tracker](https://www.ethgastracker.com/network/mainnet) - Real-time ETH gas prices and historical analytics.
 - [Formo](https://formo.so/) - Product and onchain analytics for Web3 apps, including funnels, retention, revenue, and wallet profiles, with a read-only MCP interface.
@@ -62,6 +63,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 ### Market Intelligence & Analysis
 
+- [AssetFeed](https://assetfeed.com/mcp) - Tracks what finance and crypto sources say about assets, with market data for crypto, stocks, ETFs, forex and commodities through a remote MCP server.
 - [ClearTrace](https://cleartracedata.com/) - Free DEX execution-quality benchmarks (slippage, revert rates, MEV sandwich exposure) and volume attribution across ETH, Base, Arbitrum, and Optimism, with a keyless API and open dataset.
 - [CryptoPanic](https://cryptopanic.com/) - News aggregator with real-time updates, sentiment analysis, and market impact tracking.
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
@@ -76,6 +78,8 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Rekt News](https://rekt.news/) - Analysis and reports on DeFi hacks, scams, and exploits.
 - [RWA.xyz](https://rwa.xyz/) - Data platform for tokenized real-world assets, stablecoins, and on-chain treasuries.
 - [Sentora](https://sentora.com/) - Crypto analytics platform with ML-driven signals.
+- [TickCadence](https://tickcadence.com/) - Crypto catalyst calendar and market intelligence hub tracking token unlocks, US macro releases, exchange listings, daily market briefs, and CEX fee comparisons.
+- [X-RAY](https://x-ray.me/) - Pages of Web3 organisations: who controls each one, where its capital sits and where it stands with regulators, every fact with its source.
 
 ## Blockchain Oracles
 
@@ -92,10 +96,15 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 ## Data Providers
 
+- [Bitculator](https://bitculator.com/en/crypto-api) - Crypto market data API with prices, OHLCV history, indicators and the Fear & Greed index, over REST and MCP.
 - [BlockVectra](https://docs.blockvectra.com/en/api/data/) - Indexed EVM data API for transactions and ERC-20 transfers, with a TypeScript SDK.
+- [Chord](https://getchord.xyz/docs/build/) - DEX swap index for ETH, Base, Arbitrum, BNB Chain, Avalanche, Monad, Arc, Robinhood Chain, and Solana, with a keyless REST API and WebSocket for trades, candles, token stats, and wallet PnL.
+- [CoinXview](https://coinxview.com/free-crypto-api) - Keyless REST API with volume-weighted prices from 22 exchanges for 1,200+ coins, OHLC history, a Fear & Greed index and a 0-100 per-coin risk score.
 - [Covalent](https://www.covalenthq.com/) - Historical datasets, Covalent Unified API: [goldrush API](https://goldrush.dev/).
 - [Femtos](https://femtos.xyz/) - Hyperliquid data API for HyperCore, HyperEVM and Elysium over REST, WebSocket, a Hyperliquid-compatible endpoint and a hosted MCP server.
 - [Hydromancer](https://hydromancer.xyz/) - Hyperliquid data API with REST and WebSocket access to fills, positions, liquidations and L2/L4 order books, plus a free historical archive (Reservoir).
+- [MadeOnSol](https://madeonsol.com/api-docs) - REST and WebSocket APIs for wallet activity, token deployer history, and DEX trades on Solana and Robinhood Chain.
+- [Melega Space](https://www.melega.space/developers) - Public beta read API with project discovery and DEX market observations.
 - [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
 - [Sharpe](https://www.sharpe.ai/docs/api-reference) - Crypto market data API for funding rates, futures, options, arbitrage, narratives, ecosystems, news, and exchange listings.
 - [Space and Time](https://spaceandtime.io/) - Decentralized data warehouse with ZK-based Proof-of-SQL for verifiable queries.
@@ -115,6 +124,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [goteth](https://github.com/migalabs/goteth) - ETH indexer written in Go, designed for scalability.
 - [Indexed](https://www.indexed.xyz/) - Public, decoded crypto datasets. Updated every 10 mins.
 - [Kong](https://github.com/yearn/kong) - Real-time and historical EVM indexer.
+- [nuthatch](https://github.com/nuthatch-org/nuthatch) - Self-hosted EVM indexer that turns a contract's event history into local SQL, served over HTTP and MCP.
 - [Ponder](https://ponder.sh) - End-to-end type safe EVM indexer based on Viem.
 - [Reth Indexer](https://github.com/joshstevens19/reth-indexer) - Indexer which reads directly from the reth database.
 - [rindexer](https://rindexer.xyz/) - High-performance ETH indexer written in Rust.
@@ -165,8 +175,10 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Infura](https://infura.io/) - ETH and IPFS APIs and developer tools for scalable dApp infrastructure.
 - [Lava Network](https://gateway.lavanet.xyz/chains) - Decentralized RPC provider network supporting various blockchains.
 - [OnFinality](https://onfinality.io/) - Blockchain infrastructure platform providing reliable multichain RPC APIs, dedicated nodes, indexing services, staking and validator infrastructure, and network prototyping tools across 130+ blockchain networks.
+- [OrbitFlare](https://orbitflare.com/) - Solana RPC with Yellowstone gRPC, Jetstream and Shredstream streaming, plus BNB Chain, Polygon and Robinhood Chain RPC; free tier available.
 - [QuickNode](https://www.quicknode.com/) - Multi-chain node infrastructure for Web3 developers.
 - [Skip Protocol](https://docs.skip.build/connect/developers/providers) - RPC provider offering access to various blockchain networks.
+- [SolidRPC](https://solidrpc.io/) - Managed EVM JSON-RPC service with archive data, tracing, and automatic failover behind one endpoint.
 - [Triton One](https://triton.one/) - High-performance RPC solutions for Solana, Sui, and other blockchains with dedicated infrastructure.
 
 ## SDKs and Libraries
@@ -176,6 +188,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Foundry](https://book.getfoundry.sh/) - Modern EVM smart contract development toolchain via CLI and Solidity scripts.
 - [Hardhat](https://hardhat.org/) - ETH development environment for professionals.
 - [Multiproof](https://github.com/stakewise/multiproof) - Python library for generating Merkle trees and proofs, fully compatible with OpenZeppelin contracts.
+- [Siebly Hyperliquid SDK](https://github.com/sieblyio/hyperliquid-api) - Open-source TypeScript SDK for the Hyperliquid API, with REST and WebSocket clients for candles, funding history, order books, fills and account state.
 - [Tenderly](https://tenderly.co/) - Smart contract debugging, simulation, and real-time monitoring with transaction tracing.
 - [thirdweb](https://thirdweb.com/) - Full-stack Web3 SDK with prebuilt contracts, wallet infrastructure, and frontend SDKs.
 - [Viem](https://github.com/wevm/viem) - Modern modular TypeScript interface for ETH.
