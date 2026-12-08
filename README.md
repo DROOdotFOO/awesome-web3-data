@@ -69,6 +69,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
+- [IMBA Wallet KYT & Agent API](https://api-docs.imbawallet.com/agent) - Paid KYT crypto address risk screening API & MIT MCP (`tron_usdt`, `eth`, `btc`) with OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`) and Ed25519 prepaid spend-only cards & eSIMs (zero crypto-withdrawal endpoints).
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
