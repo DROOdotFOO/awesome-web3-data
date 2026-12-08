@@ -67,6 +67,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [ClearTrace](https://cleartracedata.com/) - Free DEX execution-quality benchmarks (slippage, revert rates, MEV sandwich exposure) and volume attribution across ETH, Base, Arbitrum, and Optimism, with a keyless API and open dataset.
 - [CryptoPanic](https://cryptopanic.com/) - News aggregator with real-time updates, sentiment analysis, and market impact tracking.
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
+- [Dexpion Open Data](https://github.com/alicaneroglu0-bot/dexpion-open-data) - Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0).
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
@@ -79,8 +80,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Sentora](https://sentora.com/) - Crypto analytics platform with ML-driven signals.
 - [TickCadence](https://tickcadence.com/) - Crypto catalyst calendar and market intelligence hub tracking token unlocks, US macro releases, exchange listings, daily market briefs, and CEX fee comparisons.
 - [X-RAY](https://x-ray.me/) - Pages of Web3 organisations: who controls each one, where its capital sits and where it stands with regulators, every fact with its source.
-- [Dexpion Open Data](https://github.com/alicaneroglu0-bot/dexpion-open-data) - Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0).
-
+- 
 ## Blockchain Oracles
 
 - [API3](https://api3.org/) - First-party oracle solution for smart contracts.
