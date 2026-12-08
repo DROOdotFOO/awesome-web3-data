@@ -79,6 +79,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Sentora](https://sentora.com/) - Crypto analytics platform with ML-driven signals.
 - [TickCadence](https://tickcadence.com/) - Crypto catalyst calendar and market intelligence hub tracking token unlocks, US macro releases, exchange listings, daily market briefs, and CEX fee comparisons.
 - [X-RAY](https://x-ray.me/) - Pages of Web3 organisations: who controls each one, where its capital sits and where it stands with regulators, every fact with its source.
+- [Dexpion Open Data](https://github.com/alicaneroglu0-bot/dexpion-open-data) - Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0).
 
 ## Blockchain Oracles
 
