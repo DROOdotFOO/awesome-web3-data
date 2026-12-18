@@ -96,6 +96,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ## Data Providers
 
 - [Bitculator](https://bitculator.com/en/crypto-api) - Crypto market data API with prices, OHLCV history, indicators and the Fear & Greed index, over REST and MCP.
+- [Bitpont](https://www.bitpont.com/developers/api-reference/) - REST API for paginated EVM wallet balances with token addresses, decimals, raw amounts and USD estimates where available.
 - [BlockVectra](https://docs.blockvectra.com/en/api/data/) - Indexed EVM data API for transactions and ERC-20 transfers, with a TypeScript SDK.
 - [Chord](https://getchord.xyz/docs/build/) - DEX swap index for ETH, Base, Arbitrum, BNB Chain, Avalanche, Monad, Arc, Robinhood Chain, and Solana, with a keyless REST API and WebSocket for trades, candles, token stats, and wallet PnL.
 - [CoinXview](https://coinxview.com/free-crypto-api) - Keyless REST API with volume-weighted prices from 22 exchanges for 1,200+ coins, OHLC history, a Fear & Greed index and a 0-100 per-coin risk score.
