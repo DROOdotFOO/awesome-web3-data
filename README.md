@@ -73,6 +73,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
 - [PandaMetrics](https://pandametrics.xyz/) - Blockchain data analytics platform.
+- [PautaDesk](https://pautadesk.xyz/p2p-premium/) - Daily USDT P2P premium data for Latin American markets, tracking the spread between peer-to-peer prices and official exchange rates.
 - [Rated Network](https://www.rated.network/) - Insights on blockchain networks, focusing on validator performance.
 - [Rekt News](https://rekt.news/) - Analysis and reports on DeFi hacks, scams, and exploits.
 - [RWA.xyz](https://rwa.xyz/) - Data platform for tokenized real-world assets, stablecoins, and on-chain treasuries.
