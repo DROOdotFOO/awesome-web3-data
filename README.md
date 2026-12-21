@@ -69,6 +69,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
+- [HyperPodium](https://hyperpodium.xyz/) - Analytics for Hyperliquid traders, bots and market makers, with a leaderboard that weighs each record's return against its worst drop and a read API.
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
