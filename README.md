@@ -173,6 +173,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Helius](https://www.helius.dev/) - Solana RPC & API platform providing comprehensive infrastructure, NFT APIs and transaction APIs.
 - [Infura](https://infura.io/) - ETH and IPFS APIs and developer tools for scalable dApp infrastructure.
 - [Lava Network](https://gateway.lavanet.xyz/chains) - Decentralized RPC provider network supporting various blockchains.
+- [Nano.to](https://docs.nano.to/rpc) - Public Nano (XNO) node RPC: account balances and history, blocks and receivable funds, usable without a key.
 - [OnFinality](https://onfinality.io/) - Blockchain infrastructure platform providing reliable multichain RPC APIs, dedicated nodes, indexing services, staking and validator infrastructure, and network prototyping tools across 130+ blockchain networks.
 - [OrbitFlare](https://orbitflare.com/) - Solana RPC with Yellowstone gRPC, Jetstream and Shredstream streaming, plus BNB Chain, Polygon and Robinhood Chain RPC; free tier available.
 - [QuickNode](https://www.quicknode.com/) - Multi-chain node infrastructure for Web3 developers.
