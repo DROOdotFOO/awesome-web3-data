@@ -75,6 +75,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
 - [Hyperliquid Whale Radar CLI](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Open-source, zero-dependency Python CLI that queries live Hyperliquid Mainnet top-PnL whale accounts, real-time open perpetual positions, and proportional position sizing.
 - [HyperPodium](https://hyperpodium.xyz/) - Analytics for Hyperliquid traders, bots and market makers, with a leaderboard that weighs each record's return against its worst drop and a read API.
+- [KrushBet Withdrawal Fee Datasets](https://krushbet.com/research/crypto-casino-withdrawal-fees/) - Open CC BY 4.0 CSV and JSON datasets tracking fixed ETH, ERC-20, TRC-20, Solana, and Litecoin withdrawal fees and supported cashier networks.
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
