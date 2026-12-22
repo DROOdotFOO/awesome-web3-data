@@ -192,6 +192,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ## SDKs and Libraries
 
 - [Anchor](https://www.anchor-lang.com/) - Framework for Solana smart contract development in Rust.
+- [BlazePhoenix SDK](https://github.com/blazephoenixxyz-crypto/SDK) - MIT-licensed TypeScript SDK that reads DEX aggregator quotes from the on-chain Quoter contract through the user's own RPC on Base, ETH, Optimism, Arbitrum and Robinhood Chain.
 - [ethers.js](https://docs.ethers.io/) - Complete ETH library and wallet implementation in JavaScript.
 - [Foundry](https://book.getfoundry.sh/) - Modern EVM smart contract development toolchain via CLI and Solidity scripts.
 - [Hardhat](https://hardhat.org/) - ETH development environment for professionals.
