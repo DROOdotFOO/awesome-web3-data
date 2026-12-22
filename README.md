@@ -179,6 +179,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [dRPC](https://drpc.org/) - Decentralized RPC network with multi-provider aggregation and flat-rate pricing.
 - [Flashbots](https://protect.flashbots.net/) - Protect RPC endpoint for MEV-protected ETH transactions.
 - [Helius](https://www.helius.dev/) - Solana RPC & API platform providing comprehensive infrastructure, NFT APIs and transaction APIs.
+- [Holosol](https://holosol.xyz/) - Solana and 13 EVM chains' RPC paid per call over x402 (USDC or SOL), no API key or account, with a hosted MCP server.
 - [Infura](https://infura.io/) - ETH and IPFS APIs and developer tools for scalable dApp infrastructure.
 - [Lava Network](https://gateway.lavanet.xyz/chains) - Decentralized RPC provider network supporting various blockchains.
 - [OnFinality](https://onfinality.io/) - Blockchain infrastructure platform providing reliable multichain RPC APIs, dedicated nodes, indexing services, staking and validator infrastructure, and network prototyping tools across 130+ blockchain networks.
