@@ -70,10 +70,14 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [CryptoKeyhole](https://cryptokeyhole.com/) - On-chain and market analytics for BTC, ETH and more, with a keyless API and on-chain metrics calculated from its own full nodes.
 - [CryptoPanic](https://cryptopanic.com/) - News aggregator with real-time updates, sentiment analysis, and market impact tracking.
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
+- [Dexpion Open Data](https://github.com/alicaneroglu0-bot/dexpion-open-data) - Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0).
+- [DexTrading](https://dextrading.com/) - Ranks Solana, BNB Chain, Base and ETH traders by realised profit, shows which narratives money is moving into, and serves both through a remote MCP server.
 - [FreezeRadar](https://freezeradar.com/developers) - Issuer blacklist, sanctions, and live freeze/release data for USDT, USDC, and PAXG on ETH, Base, Arbitrum, Optimism, Avalanche, Tron, BSC, Polygon, and Solana, via a public API and events feed.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
 - [Hyperliquid Whale Radar CLI](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Open-source, zero-dependency Python CLI that queries live Hyperliquid Mainnet top-PnL whale accounts, real-time open perpetual positions, and proportional position sizing.
+- [HyperPodium](https://hyperpodium.xyz/) - Analytics for Hyperliquid traders, bots and market makers, with a leaderboard that weighs each record's return against its worst drop and a read API.
+- [KrushBet Withdrawal Fee Datasets](https://krushbet.com/research/crypto-casino-withdrawal-fees/) - Open CC BY 4.0 CSV and JSON datasets tracking fixed ETH, ERC-20, TRC-20, Solana, and Litecoin withdrawal fees and supported cashier networks.
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
@@ -105,6 +109,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Bitpont](https://www.bitpont.com/developers/api-reference/) - REST API for paginated EVM wallet balances with token addresses, decimals, raw amounts and USD estimates where available.
 - [BlockVectra](https://docs.blockvectra.com/en/api/data/) - Indexed EVM data API for transactions and ERC-20 transfers, with a TypeScript SDK.
 - [Cabal Hunter](https://cabal-hunter.com/docs) - Solana memecoin holder-structure API and MCP server covering launch-window buyers, shared funding wallets, deployer launch history and KOL wallet networks.
+- [ChainHandbook Stablecoin Data](https://github.com/dessi877/stablecoin-data) - Monthly stablecoin supply dataset (total supply, top coins by backing mechanism, supply by chain, monthly history) as CSV under CC BY 4.0, rebuilt from DefiLlama by GitHub Actions.
 - [Chord](https://getchord.xyz/docs/build/) - DEX swap index for ETH, Base, Arbitrum, BNB Chain, Avalanche, Monad, Arc, Robinhood Chain, and Solana, with a keyless REST API and WebSocket for trades, candles, token stats, and wallet PnL.
 - [CoinPaprika](https://docs.coinpaprika.com/) - Crypto market data API for 12,000+ coins and 350+ exchanges: prices, tickers, markets and OHLCV history, plus a hosted MCP server.
 - [CoinXview](https://coinxview.com/free-crypto-api) - Keyless REST API with volume-weighted prices from 22 exchanges for 1,200+ coins, OHLC history, a Fear & Greed index and a 0-100 per-coin risk score.
@@ -113,6 +118,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Femtos](https://femtos.xyz/) - Hyperliquid data API for HyperCore, HyperEVM and Elysium over REST, WebSocket, a Hyperliquid-compatible endpoint and a hosted MCP server.
 - [Hydromancer](https://hydromancer.xyz/) - Hyperliquid data API with REST and WebSocket access to fills, positions, liquidations and L2/L4 order books, plus a free historical archive (Reservoir).
 - [IsMarketUp](https://ismarketup.com/climate/embed) - Daily crypto market index from -4 to +4, with its full history in JSON and CSV over a keyless API, and an MCP server.
+- [LASIIMOV Rug Check](https://lasiimov.com/developers) - Keyless JSON API with a 0-100 rug-risk score and its reasons for memecoins on Solana, Base, BNB Chain and ETH, plus a daily memecoin crash dataset in CSV.
 - [MadeOnSol](https://madeonsol.com/api-docs) - REST and WebSocket APIs for wallet activity, token deployer history, and DEX trades on Solana and Robinhood Chain.
 - [Melega Space](https://www.melega.space/developers) - Public beta read API with project discovery and DEX market observations.
 - [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
