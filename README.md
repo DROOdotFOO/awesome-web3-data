@@ -120,6 +120,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Melega Space](https://www.melega.space/developers) - Public beta read API with project discovery and DEX market observations.
 - [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
 - [Scavenger Security Labs](https://api.leanupjs.org/docs) - Read-only EVM (ETH, Base, BSC, Arbitrum) bytecode/EIP-3009 hook inspection and Solana SPL token concentration risk API over x402 Base USDC and hosted MCP.
+- [Resolution Watch](https://dash.polym.uk/llms.txt) - Keyless JSON files on Polymarket and its UMA oracle on Polygon: live disputes, reversal rates by category, rule notices, and order flow concentration per market.
 - [Sharpe](https://www.sharpe.ai/docs/api-reference) - Crypto market data API for funding rates, futures, options, arbitrage, narratives, ecosystems, news, and exchange listings.
 - [SolPulseData](https://solpulsedata.duckdns.org/) - Pay-per-call x402 data API for BTC, ETH, SOL and LINK prices, support/resistance levels and DEX spreads, plus gas costs and token checks, payable in USDC on Base, Solana, Polygon and Arbitrum.
 - [Space and Time](https://spaceandtime.io/) - Decentralized data warehouse with ZK-based Proof-of-SQL for verifiable queries.
