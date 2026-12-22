@@ -72,6 +72,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [FreezeRadar](https://freezeradar.com/developers) - Issuer blacklist, sanctions, and live freeze/release data for USDT, USDC, and PAXG on ETH, Base, Arbitrum, Optimism, Avalanche, Tron, BSC, Polygon, and Solana, via a public API and events feed.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
+- [Hyperliquid Whale Radar CLI](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Open-source, zero-dependency Python CLI that queries live Hyperliquid Mainnet top-PnL whale accounts, real-time open perpetual positions, and proportional position sizing.
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
