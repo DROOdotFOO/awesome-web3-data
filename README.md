@@ -117,6 +117,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
 - [Scavenger Security Labs](https://api.leanupjs.org/docs) - Read-only EVM (ETH, Base, BSC, Arbitrum) bytecode/EIP-3009 hook inspection and Solana SPL token concentration risk API over x402 Base USDC and hosted MCP.
 - [Sharpe](https://www.sharpe.ai/docs/api-reference) - Crypto market data API for funding rates, futures, options, arbitrage, narratives, ecosystems, news, and exchange listings.
+- [SolPulseData](https://solpulsedata.duckdns.org/) - Pay-per-call x402 data API for BTC, ETH, SOL and LINK prices, support/resistance levels and DEX spreads, plus gas costs and token checks, payable in USDC on Base, Solana, Polygon and Arbitrum.
 - [Space and Time](https://spaceandtime.io/) - Decentralized data warehouse with ZK-based Proof-of-SQL for verifiable queries.
 - [Tickerz](https://tickerz.com/docs) - Daily on-chain activity indexes (pump.fun launches on Solana, x402 paid calls on Base) with a free JSON API and an MCP server.
 
