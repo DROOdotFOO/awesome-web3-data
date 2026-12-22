@@ -70,8 +70,9 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [CryptoKeyhole](https://cryptokeyhole.com/) - On-chain and market analytics for BTC, ETH and more, with a keyless API and on-chain metrics calculated from its own full nodes.
 - [CryptoPanic](https://cryptopanic.com/) - News aggregator with real-time updates, sentiment analysis, and market impact tracking.
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
-- [FreezeRadar](https://freezeradar.com/developers) - Issuer blacklist, sanctions, and live freeze/release data for USDT, USDC, and PAXG on ETH, Base, Arbitrum, Optimism, Avalanche, Tron, BSC, Polygon, and Solana, via a public API and events feed.
+- [Dexpion Open Data](https://github.com/alicaneroglu0-bot/dexpion-open-data) - Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0).
 - [DexTrading](https://dextrading.com/) - Ranks Solana, BNB Chain, Base and ETH traders by realised profit, shows which narratives money is moving into, and serves both through a remote MCP server.
+- [FreezeRadar](https://freezeradar.com/developers) - Issuer blacklist, sanctions, and live freeze/release data for USDT, USDC, and PAXG on ETH, Base, Arbitrum, Optimism, Avalanche, Tron, BSC, Polygon, and Solana, via a public API and events feed.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
 - [Hyperliquid Whale Radar CLI](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Open-source, zero-dependency Python CLI that queries live Hyperliquid Mainnet top-PnL whale accounts, real-time open perpetual positions, and proportional position sizing.
@@ -121,8 +122,8 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [MadeOnSol](https://madeonsol.com/api-docs) - REST and WebSocket APIs for wallet activity, token deployer history, and DEX trades on Solana and Robinhood Chain.
 - [Melega Space](https://www.melega.space/developers) - Public beta read API with project discovery and DEX market observations.
 - [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
-- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Read-only EVM (ETH, Base, BSC, Arbitrum) bytecode/EIP-3009 hook inspection and Solana SPL token concentration risk API over x402 Base USDC and hosted MCP.
 - [Resolution Watch](https://dash.polym.uk/llms.txt) - Keyless JSON files on Polymarket and its UMA oracle on Polygon: live disputes, reversal rates by category, rule notices, and order flow concentration per market.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Read-only EVM (ETH, Base, BSC, Arbitrum) bytecode/EIP-3009 hook inspection and Solana SPL token concentration risk API over x402 Base USDC and hosted MCP.
 - [Sharpe](https://www.sharpe.ai/docs/api-reference) - Crypto market data API for funding rates, futures, options, arbitrage, narratives, ecosystems, news, and exchange listings.
 - [SolPulseData](https://solpulsedata.duckdns.org/) - Pay-per-call x402 data API for BTC, ETH, SOL and LINK prices, support/resistance levels and DEX spreads, plus gas costs and token checks, payable in USDC on Base, Solana, Polygon and Arbitrum.
 - [Space and Time](https://spaceandtime.io/) - Decentralized data warehouse with ZK-based Proof-of-SQL for verifiable queries.
