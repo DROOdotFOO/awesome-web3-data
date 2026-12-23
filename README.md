@@ -42,6 +42,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 - [DeBank](https://debank.com/) - Multi-chain portfolio tracker with DeFi analytics and protocol breakdowns.
 - [Dune Analytics](https://dune.com/) - Community-powered crypto analytics with SQL queries and dashboards.
+- [ETFi](https://etfi.xyz/) - Market intelligence terminal for tokenized stocks, ETFs, and RWAs comparing live prices, venue spreads, basis, and issuer coverage across on-chain venues.
 - [Pharos](https://pharos.watch/) - Stablecoin analytics dashboard tracking supply, peg stability, liquidity, reserves, yield, and risk signals.
 - [Rotki](https://rotki.com/) - Privacy-preserving, open-source portfolio tracker and analytics tool.
 - [TrueHold](https://www.truehold.xyz/) - Multi-chain portfolio tracker that reads wallets by public address, exchanges via read-only API keys, and Hyperliquid and Lighter perp positions.
