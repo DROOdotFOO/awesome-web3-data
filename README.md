@@ -13,7 +13,6 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
   - [Market Intelligence & Analysis](#market-intelligence--analysis)
 - [Blockchain Oracles](#blockchain-oracles)
 - [Data Providers](#data-providers)
-- [DeFi Incident Tracker](https://defisafetytools.com/incidents/) - Open dataset of DeFi security incidents and exploits: per-incident source links and loss figures, JSON/CSV downloads, weekly updates, Zenodo DOI. [GitHub](https://github.com/shmk586/defi-incident-tracker).
 - [ETL Tools](#etl-tools)
 - [Indexers](#indexers)
 - [Infrastructure](#infrastructure)
@@ -115,6 +114,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [CoinPaprika](https://docs.coinpaprika.com/) - Crypto market data API for 12,000+ coins and 350+ exchanges: prices, tickers, markets and OHLCV history, plus a hosted MCP server.
 - [CoinXview](https://coinxview.com/free-crypto-api) - Keyless REST API with volume-weighted prices from 22 exchanges for 1,200+ coins, OHLC history, a Fear & Greed index and a 0-100 per-coin risk score.
 - [Covalent](https://www.covalenthq.com/) - Historical datasets, Covalent Unified API: [goldrush API](https://goldrush.dev/).
+- [DeFi Incident Tracker](https://defisafetytools.com/incidents/) - Open dataset of DeFi security incidents and exploits: per-incident source links and loss figures, JSON/CSV downloads, weekly updates, Zenodo DOI. [GitHub](https://github.com/shmk586/defi-incident-tracker).
 - [DexPaprika](https://docs.dexpaprika.com/introduction) - DEX data API for pools, tokens, swaps and OHLCV across 35 chains, with SSE price streams and a hosted MCP server.
 - [Femtos](https://femtos.xyz/) - Hyperliquid data API for HyperCore, HyperEVM and Elysium over REST, WebSocket, a Hyperliquid-compatible endpoint and a hosted MCP server.
 - [Hydromancer](https://hydromancer.xyz/) - Hyperliquid data API with REST and WebSocket access to fills, positions, liquidations and L2/L4 order books, plus a free historical archive (Reservoir).
