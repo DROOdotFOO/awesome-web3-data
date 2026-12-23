@@ -65,6 +65,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ### Market Intelligence & Analysis
 
 - [AssetFeed](https://assetfeed.com/mcp) - Tracks what finance and crypto sources say about assets, with market data for crypto, stocks, ETFs, forex and commodities through a remote MCP server.
+- [BTCMox Funding Rates](https://www.btcmox.com/funding-rates/) - Compares perpetual funding intervals and models spot and perpetual cash flows after costs.
 - [Chain Almanac](https://chainalmanac.com/) - Hourly measurements of perp funding on Hyperliquid, Binance and Bybit and of USDC bridge costs across 10 chains, with CSV downloads.
 - [ClearTrace](https://cleartracedata.com/) - Free DEX execution-quality benchmarks (slippage, revert rates, MEV sandwich exposure) and volume attribution across ETH, Base, Arbitrum, and Optimism, with a keyless API and open dataset.
 - [CryptoKeyhole](https://cryptokeyhole.com/) - On-chain and market analytics for BTC, ETH and more, with a keyless API and on-chain metrics calculated from its own full nodes.
