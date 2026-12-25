@@ -89,6 +89,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Rekt News](https://rekt.news/) - Analysis and reports on DeFi hacks, scams, and exploits.
 - [RWA.xyz](https://rwa.xyz/) - Data platform for tokenized real-world assets, stablecoins, and on-chain treasuries.
 - [Sentora](https://sentora.com/) - Crypto analytics platform with ML-driven signals.
+- [Sharp Poly CLI](https://github.com/adityawirawan002/sharp-poly-cli) - Open-source CLI and MCP server for Polymarket whale-leaderboard analytics, market/order-book data, and CLOB API workflows.
 - [TickCadence](https://tickcadence.com/) - Crypto catalyst calendar and market intelligence hub tracking token unlocks, US macro releases, exchange listings, daily market briefs, and CEX fee comparisons.
 - [TrikalD](https://trikaldai.com/) - On-chain market alerts with a public ledger where each alert is graded within 24 hours.
 - [web3coverage open data](https://github.com/web3coverage/web3-open-data) - Open CSV datasets: monthly Web3 hiring index and Korean exchange listings with post-listing price moves, CC BY 4.0.
