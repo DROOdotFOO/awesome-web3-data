@@ -90,6 +90,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [RWA.xyz](https://rwa.xyz/) - Data platform for tokenized real-world assets, stablecoins, and on-chain treasuries.
 - [Sentora](https://sentora.com/) - Crypto analytics platform with ML-driven signals.
 - [TickCadence](https://tickcadence.com/) - Crypto catalyst calendar and market intelligence hub tracking token unlocks, US macro releases, exchange listings, daily market briefs, and CEX fee comparisons.
+- [TrikalD](https://trikaldai.com/) - On-chain market alerts with a public ledger where each alert is graded within 24 hours.
 - [web3coverage open data](https://github.com/web3coverage/web3-open-data) - Open CSV datasets: monthly Web3 hiring index and Korean exchange listings with post-listing price moves, CC BY 4.0.
 - [X-RAY](https://x-ray.me/) - Pages of Web3 organisations: who controls each one, where its capital sits and where it stands with regulators, every fact with its source.
 
