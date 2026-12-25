@@ -2,6 +2,8 @@
 
 Thank you for considering contributing to awesome-web3-data! We welcome contributions from the community to help improve and expand this curated list of high-quality Web3 data resources, tools, and APIs.
 
+If you find this list useful, please consider [starring the repository](https://github.com/DROOdotFOO/awesome-web3-data).
+
 ## How to Contribute
 
 1. **Fork the Repository**: Start by forking the repository to your GitHub account.
