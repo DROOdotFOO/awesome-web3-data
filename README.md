@@ -81,6 +81,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [HyperPodium](https://hyperpodium.xyz/) - Analytics for Hyperliquid traders, bots and market makers, with a leaderboard that weighs each record's return against its worst drop and a read API.
 - [KrushBet Withdrawal Fee Datasets](https://krushbet.com/research/crypto-casino-withdrawal-fees/) - Open CC BY 4.0 CSV and JSON datasets tracking fixed ETH, ERC-20, TRC-20, Solana, and Litecoin withdrawal fees and supported cashier networks.
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
+- [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news aggregator that ranks stories by AI market-impact score, with Bitcoin signals, RSS feeds and a free remote MCP server.
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
 - [PandaMetrics](https://pandametrics.xyz/) - Blockchain data analytics platform.
