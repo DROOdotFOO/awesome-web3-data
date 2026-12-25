@@ -193,6 +193,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 - [Alchemy](https://www.alchemy.com/) - Blockchain development platform with APIs, SDKs, and node infrastructure.
 - [Ankr](https://www.ankr.com) - Web3 API provider with a free tier. Supports Web3 login and payments for the lower tier plan.
+- [Carbium](https://carbium.sh/) - Solana RPC, DAS, WebSocket, Yellowstone gRPC and webhooks, plus a quote API and router; free tier available.
 - [Chainstack](https://chainstack.com) - Web3 APIs including IPFS access and Subgraphs hosting.
 - [dRPC](https://drpc.org/) - Decentralized RPC network with multi-provider aggregation and flat-rate pricing.
 - [Flashbots](https://protect.flashbots.net/) - Protect RPC endpoint for MEV-protected ETH transactions.
