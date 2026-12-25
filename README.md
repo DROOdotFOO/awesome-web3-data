@@ -42,6 +42,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 - [DeBank](https://debank.com/) - Multi-chain portfolio tracker with DeFi analytics and protocol breakdowns.
 - [Dune Analytics](https://dune.com/) - Community-powered crypto analytics with SQL queries and dashboards.
+- [ETFi](https://etfi.xyz/) - Market intelligence terminal for tokenized stocks, ETFs, and RWAs comparing live prices, venue spreads, basis, and issuer coverage across on-chain venues.
 - [Pharos](https://pharos.watch/) - Stablecoin analytics dashboard tracking supply, peg stability, liquidity, reserves, yield, and risk signals.
 - [Rotki](https://rotki.com/) - Privacy-preserving, open-source portfolio tracker and analytics tool.
 - [TrueHold](https://www.truehold.xyz/) - Multi-chain portfolio tracker that reads wallets by public address, exchanges via read-only API keys, and Hyperliquid and Lighter perp positions.
@@ -51,6 +52,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ### Data Visualization & Exploration
 
 - [Allium](https://www.allium.so/) - Accurate, fast, simple blockchain data.
+- [Bloopa](https://bloopa.net) - Live bubble chart of the top 1,000 crypto assets using CoinGecko data, with token unlock and staking views.
 - [Bubble Maps](https://bubblemaps.io/) - Interactive maps for exploring blockchain data.
 - [Chainbase](https://chainbase.com/) - SQL-based multi-chain data platform with APIs for building analytics.
 - [Cielo Finance](https://cielo.finance/) - On-chain activity tracker and breakout wallet discovery.
@@ -65,20 +67,32 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 - [AssetFeed](https://assetfeed.com/mcp) - Tracks what finance and crypto sources say about assets, with market data for crypto, stocks, ETFs, forex and commodities through a remote MCP server.
 - [AutoCat](https://autocatsol.com/) - Solana analytics desk for token risk: rug check, first-slot bundle and wallet-cluster analysis, deployer exit tracking, and whale sell impact in the browser, with no sign-up.
+- [BTCMox Funding Rates](https://www.btcmox.com/funding-rates/) - Compares perpetual funding intervals and models spot and perpetual cash flows after costs.
+- [Chain Almanac](https://chainalmanac.com/) - Hourly measurements of perp funding on Hyperliquid, Binance and Bybit and of USDC bridge costs across 10 chains, with CSV downloads.
 - [ClearTrace](https://cleartracedata.com/) - Free DEX execution-quality benchmarks (slippage, revert rates, MEV sandwich exposure) and volume attribution across ETH, Base, Arbitrum, and Optimism, with a keyless API and open dataset.
+- [CryptoKeyhole](https://cryptokeyhole.com/) - On-chain and market analytics for BTC, ETH and more, with a keyless API and on-chain metrics calculated from its own full nodes.
 - [CryptoPanic](https://cryptopanic.com/) - News aggregator with real-time updates, sentiment analysis, and market impact tracking.
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
+- [Dexpion Open Data](https://github.com/alicaneroglu0-bot/dexpion-open-data) - Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0).
+- [DexTrading](https://dextrading.com/) - Ranks Solana, BNB Chain, Base and ETH traders by realised profit, shows which narratives money is moving into, and serves both through a remote MCP server.
+- [FreezeRadar](https://freezeradar.com/developers) - Issuer blacklist, sanctions, and live freeze/release data for USDT, USDC, and PAXG on ETH, Base, Arbitrum, Optimism, Avalanche, Tron, BSC, Polygon, and Solana, via a public API and events feed.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
+- [Hyperliquid Whale Radar CLI](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Open-source, zero-dependency Python CLI that queries live Hyperliquid Mainnet top-PnL whale accounts, real-time open perpetual positions, and proportional position sizing.
+- [HyperPodium](https://hyperpodium.xyz/) - Analytics for Hyperliquid traders, bots and market makers, with a leaderboard that weighs each record's return against its worst drop and a read API.
+- [KrushBet Withdrawal Fee Datasets](https://krushbet.com/research/crypto-casino-withdrawal-fees/) - Open CC BY 4.0 CSV and JSON datasets tracking fixed ETH, ERC-20, TRC-20, Solana, and Litecoin withdrawal fees and supported cashier networks.
 - [LlamaRisk](https://portal.llamarisk.com/) - DeFi risk management platform with dashboards.
 - [Messari](https://messari.io/) - Market intelligence with research, metrics, and visualization tools.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
 - [PandaMetrics](https://pandametrics.xyz/) - Blockchain data analytics platform.
+- [PNL](https://pnl.social/docs) - Hyperliquid and Solana memecoin traders by name: rank, open positions, token calls, and which named traders are long or short a market, over a REST API and a remote MCP server.
 - [Rated Network](https://www.rated.network/) - Insights on blockchain networks, focusing on validator performance.
 - [Rekt News](https://rekt.news/) - Analysis and reports on DeFi hacks, scams, and exploits.
 - [RWA.xyz](https://rwa.xyz/) - Data platform for tokenized real-world assets, stablecoins, and on-chain treasuries.
 - [Sentora](https://sentora.com/) - Crypto analytics platform with ML-driven signals.
 - [TickCadence](https://tickcadence.com/) - Crypto catalyst calendar and market intelligence hub tracking token unlocks, US macro releases, exchange listings, daily market briefs, and CEX fee comparisons.
+- [TrikalD](https://trikaldai.com/) - On-chain market alerts with a public ledger where each alert is graded within 24 hours.
+- [web3coverage open data](https://github.com/web3coverage/web3-open-data) - Open CSV datasets: monthly Web3 hiring index and Korean exchange listings with post-listing price moves, CC BY 4.0.
 - [X-RAY](https://x-ray.me/) - Pages of Web3 organisations: who controls each one, where its capital sits and where it stands with regulators, every fact with its source.
 
 ## Blockchain Oracles
@@ -97,18 +111,31 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ## Data Providers
 
 - [Bitculator](https://bitculator.com/en/crypto-api) - Crypto market data API with prices, OHLCV history, indicators and the Fear & Greed index, over REST and MCP.
+- [Bitpont](https://www.bitpont.com/developers/api-reference/) - REST API for paginated EVM wallet balances with token addresses, decimals, raw amounts and USD estimates where available.
 - [BlockVectra](https://docs.blockvectra.com/en/api/data/) - Indexed EVM data API for transactions and ERC-20 transfers, with a TypeScript SDK.
+- [Cabal Hunter](https://cabal-hunter.com/docs) - Solana memecoin holder-structure API and MCP server covering launch-window buyers, shared funding wallets, deployer launch history and KOL wallet networks.
+- [ChainHandbook Stablecoin Data](https://github.com/dessi877/stablecoin-data) - Monthly stablecoin supply dataset (total supply, top coins by backing mechanism, supply by chain, monthly history) as CSV under CC BY 4.0, rebuilt from DefiLlama by GitHub Actions.
 - [Chord](https://getchord.xyz/docs/build/) - DEX swap index for ETH, Base, Arbitrum, BNB Chain, Avalanche, Monad, Arc, Robinhood Chain, and Solana, with a keyless REST API and WebSocket for trades, candles, token stats, and wallet PnL.
+- [CoinPaprika](https://docs.coinpaprika.com/) - Crypto market data API for 12,000+ coins and 350+ exchanges: prices, tickers, markets and OHLCV history, plus a hosted MCP server.
 - [CoinXview](https://coinxview.com/free-crypto-api) - Keyless REST API with volume-weighted prices from 22 exchanges for 1,200+ coins, OHLC history, a Fear & Greed index and a 0-100 per-coin risk score.
 - [Covalent](https://www.covalenthq.com/) - Historical datasets, Covalent Unified API: [goldrush API](https://goldrush.dev/).
+- [DeFi Incident Tracker](https://defisafetytools.com/incidents/) - Open dataset of DeFi security incidents and exploits: per-incident source links and loss figures, JSON/CSV downloads, weekly updates, Zenodo DOI. [GitHub](https://github.com/shmk586/defi-incident-tracker).
+- [DexPaprika](https://docs.dexpaprika.com/introduction) - DEX data API for pools, tokens, swaps and OHLCV across 35 chains, with SSE price streams and a hosted MCP server.
 - [Femtos](https://femtos.xyz/) - Hyperliquid data API for HyperCore, HyperEVM and Elysium over REST, WebSocket, a Hyperliquid-compatible endpoint and a hosted MCP server.
 - [Hydromancer](https://hydromancer.xyz/) - Hyperliquid data API with REST and WebSocket access to fills, positions, liquidations and L2/L4 order books, plus a free historical archive (Reservoir).
+- [IsMarketUp](https://ismarketup.com/climate/embed) - Daily crypto market index from -4 to +4, with its full history in JSON and CSV over a keyless API, and an MCP server.
+- [LASIIMOV Rug Check](https://lasiimov.com/developers) - Keyless JSON API with a 0-100 rug-risk score and its reasons for memecoins on Solana, Base, BNB Chain and ETH, plus a daily memecoin crash dataset in CSV.
 - [MadeOnSol](https://madeonsol.com/api-docs) - REST and WebSocket APIs for wallet activity, token deployer history, and DEX trades on Solana and Robinhood Chain.
 - [Melega Space](https://www.melega.space/developers) - Public beta read API with project discovery and DEX market observations.
+- [Monero Merchant Index](https://github.com/benwalton34533-cpu/monero-merchant-index) - Daily open dataset (CSV/JSON, CC BY 4.0) of businesses that accept Monero (XMR), with KYC policy, Tor address and uptime fields, plus a free JSON API.
 - [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
+- [Resolution Watch](https://dash.polym.uk/llms.txt) - Keyless JSON files on Polymarket and its UMA oracle on Polygon: live disputes, reversal rates by category, rule notices, and order flow concentration per market.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Read-only EVM (ETH, Base, BSC, Arbitrum) bytecode/EIP-3009 hook inspection and Solana SPL token concentration risk API over x402 Base USDC and hosted MCP.
 - [Sharpe](https://www.sharpe.ai/docs/api-reference) - Crypto market data API for funding rates, futures, options, arbitrage, narratives, ecosystems, news, and exchange listings.
+- [SolPulseData](https://solpulsedata.duckdns.org/) - Pay-per-call x402 data API for BTC, ETH, SOL and LINK prices, support/resistance levels and DEX spreads, plus gas costs and token checks, payable in USDC on Base, Solana, Polygon and Arbitrum.
 - [Space and Time](https://spaceandtime.io/) - Decentralized data warehouse with ZK-based Proof-of-SQL for verifiable queries.
 - [Tickerz](https://tickerz.com/docs) - Daily on-chain activity indexes (pump.fun launches on Solana, x402 paid calls on Base) with a free JSON API and an MCP server.
+- [TraderMarketCap](https://tradermarketcap.com/api) - Crypto market data API with prices, market caps and 24h volume for the top 500 or so coins, each market linked to its public source, over keyless REST and a hosted MCP server.
 
 ## ETL Tools
 
@@ -168,12 +195,16 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 - [Alchemy](https://www.alchemy.com/) - Blockchain development platform with APIs, SDKs, and node infrastructure.
 - [Ankr](https://www.ankr.com) - Web3 API provider with a free tier. Supports Web3 login and payments for the lower tier plan.
+- [Carbium](https://carbium.sh/) - Solana RPC, DAS, WebSocket, Yellowstone gRPC and webhooks, plus a quote API and router; free tier available.
 - [Chainstack](https://chainstack.com) - Web3 APIs including IPFS access and Subgraphs hosting.
 - [dRPC](https://drpc.org/) - Decentralized RPC network with multi-provider aggregation and flat-rate pricing.
 - [Flashbots](https://protect.flashbots.net/) - Protect RPC endpoint for MEV-protected ETH transactions.
 - [Helius](https://www.helius.dev/) - Solana RPC & API platform providing comprehensive infrastructure, NFT APIs and transaction APIs.
+- [Holosol](https://holosol.xyz/) - Solana and 13 EVM chains' RPC paid per call over x402 (USDC or SOL), no API key or account, with a hosted MCP server.
 - [Infura](https://infura.io/) - ETH and IPFS APIs and developer tools for scalable dApp infrastructure.
 - [Lava Network](https://gateway.lavanet.xyz/chains) - Decentralized RPC provider network supporting various blockchains.
+- [Nano.to](https://docs.nano.to/rpc) - Public Nano (XNO) node RPC: account balances and history, blocks and receivable funds, usable without a key.
+- [node101](https://node101.io/en/rpc) - Managed RPC for 101+ networks on shared, single-network and dedicated plans, with a free tier and pay-as-you-go.
 - [OnFinality](https://onfinality.io/) - Blockchain infrastructure platform providing reliable multichain RPC APIs, dedicated nodes, indexing services, staking and validator infrastructure, and network prototyping tools across 130+ blockchain networks.
 - [OrbitFlare](https://orbitflare.com/) - Solana RPC with Yellowstone gRPC, Jetstream and Shredstream streaming, plus BNB Chain, Polygon and Robinhood Chain RPC; free tier available.
 - [QuickNode](https://www.quicknode.com/) - Multi-chain node infrastructure for Web3 developers.
@@ -184,6 +215,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 ## SDKs and Libraries
 
 - [Anchor](https://www.anchor-lang.com/) - Framework for Solana smart contract development in Rust.
+- [BlazePhoenix SDK](https://github.com/blazephoenixxyz-crypto/SDK) - MIT-licensed TypeScript SDK that reads DEX aggregator quotes from the on-chain Quoter contract through the user's own RPC on Base, ETH, Optimism, Arbitrum and Robinhood Chain.
 - [ethers.js](https://docs.ethers.io/) - Complete ETH library and wallet implementation in JavaScript.
 - [Foundry](https://book.getfoundry.sh/) - Modern EVM smart contract development toolchain via CLI and Solidity scripts.
 - [Hardhat](https://hardhat.org/) - ETH development environment for professionals.
