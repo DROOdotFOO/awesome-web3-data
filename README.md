@@ -127,7 +127,8 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [MadeOnSol](https://madeonsol.com/api-docs) - REST and WebSocket APIs for wallet activity, token deployer history, and DEX trades on Solana and Robinhood Chain.
 - [Melega Space](https://www.melega.space/developers) - Public beta read API with project discovery and DEX market observations.
 - [Monero Merchant Index](https://github.com/benwalton34533-cpu/monero-merchant-index) - Daily open dataset (CSV/JSON, CC BY 4.0) of businesses that accept Monero (XMR), with KYC policy, Tor address and uptime fields, plus a free JSON API.
-- [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains. - [ReserveWatch](https://thereservewatch.com/developers) - Keyless read-only API and MCP server for tokenized-commodity supply, holders and liquidity on XRPL, Solana, Stellar and ETH, reported per ledger.
+- [Moralis](https://moralis.io/) - Web3 development platform with comprehensive data APIs for various blockchains.
+- [ReserveWatch](https://thereservewatch.com/developers) - Keyless read-only API and MCP server for tokenized-commodity supply, holders and liquidity on XRPL, Solana, Stellar and ETH, reported per ledger.
 - [Resolution Watch](https://dash.polym.uk/llms.txt) - Keyless JSON files on Polymarket and its UMA oracle on Polygon: live disputes, reversal rates by category, rule notices, and order flow concentration per market.
 - [Scavenger Security Labs](https://api.leanupjs.org/docs) - Read-only EVM (ETH, Base, BSC, Arbitrum) bytecode/EIP-3009 hook inspection and Solana SPL token concentration risk API over x402 Base USDC and hosted MCP.
 - [Sharpe](https://www.sharpe.ai/docs/api-reference) - Crypto market data API for funding rates, futures, options, arbitrage, narratives, ecosystems, news, and exchange listings.
