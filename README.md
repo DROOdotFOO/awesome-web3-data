@@ -74,6 +74,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [DappRadar](https://dappradar.com/) - Dapp discovery and analytics with DeFi tracking and user activity metrics.
 - [Dexpion Open Data](https://github.com/alicaneroglu0-bot/dexpion-open-data) - Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0).
 - [DexTrading](https://dextrading.com/) - Ranks Solana, BNB Chain, Base and ETH traders by realised profit, shows which narratives money is moving into, and serves both through a remote MCP server.
+- [Feel.cash](https://feel.cash/tokenized-stock-prices) - Compares indicative buy and sell quotes for tokenized stocks by issuer and order size.
 - [FreezeRadar](https://freezeradar.com/developers) - Issuer blacklist, sanctions, and live freeze/release data for USDT, USDC, and PAXG on ETH, Base, Arbitrum, Optimism, Avalanche, Tron, BSC, Polygon, and Solana, via a public API and events feed.
 - [Glassnode](https://glassnode.com/) - On-chain market intelligence for digital assets.
 - [GMGN](https://gmgn.ai/about) - Meme-coin discovery platform. Also, check out [the bots](https://docs.gmgn.ai/index).
