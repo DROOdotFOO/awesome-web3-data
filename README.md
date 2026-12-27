@@ -45,6 +45,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [ETFi](https://etfi.xyz/) - Market intelligence terminal for tokenized stocks, ETFs, and RWAs comparing live prices, venue spreads, basis, and issuer coverage across on-chain venues.
 - [Pharos](https://pharos.watch/) - Stablecoin analytics dashboard tracking supply, peg stability, liquidity, reserves, yield, and risk signals.
 - [Rotki](https://rotki.com/) - Privacy-preserving, open-source portfolio tracker and analytics tool.
+- [Stablecoins Guide peg tracker](https://stablecoinsguide.com/tools/stablecoin-peg-tracker/) - Stablecoin dashboard showing price against the $1 peg, deviation, circulating supply and 7-day and 30-day supply change for the 30 largest USD stablecoins, using DefiLlama data.
 - [TrueHold](https://www.truehold.xyz/) - Multi-chain portfolio tracker that reads wallets by public address, exchanges via read-only API keys, and Hyperliquid and Lighter perp positions.
 - [Zapper](https://zapper.xyz/) - Multi-chain dashboard for DeFi portfolio management and yield farming optimization.
 - [Zerion](https://zerion.io/) - DeFi portfolio manager with real-time analytics and cross-chain insights.
