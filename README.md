@@ -85,6 +85,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels and insights.
 - [PandaMetrics](https://pandametrics.xyz/) - Blockchain data analytics platform.
 - [PNL](https://pnl.social/docs) - Hyperliquid and Solana memecoin traders by name: rank, open positions, token calls, and which named traders are long or short a market, over a REST API and a remote MCP server.
+- [R7Lab](https://github.com/R7lab/r7lab-mcp-actors) - Streamable HTTP MCP server and x402 v2 REST APIs providing token safety checks, multi-chain wallet audits, DeFi yields, DEX trending pools, prediction-market spreads, and Korea Kimchi premium data.
 - [Rated Network](https://www.rated.network/) - Insights on blockchain networks, focusing on validator performance.
 - [Rekt News](https://rekt.news/) - Analysis and reports on DeFi hacks, scams, and exploits.
 - [RWA.xyz](https://rwa.xyz/) - Data platform for tokenized real-world assets, stablecoins, and on-chain treasuries.
