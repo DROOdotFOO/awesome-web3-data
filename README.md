@@ -109,6 +109,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 
 ## Data Providers
 
+- [AceChange Stuck Stablecoin Data](https://www.acechange.io/sent-usdt-to-contract-address/) - Open CSV datasets (CC BY 4.0) of dollar tokens held by their own token contracts on ETH, BNB Chain, Polygon, Tron, Arbitrum, Optimism, Base and Avalanche, with USDT burns and repayments read from public chain data.
 - [Bitculator](https://bitculator.com/en/crypto-api) - Crypto market data API with prices, OHLCV history, indicators and the Fear & Greed index, over REST and MCP.
 - [Bitpont](https://www.bitpont.com/developers/api-reference/) - REST API for paginated EVM wallet balances with token addresses, decimals, raw amounts and USD estimates where available.
 - [BlockVectra](https://docs.blockvectra.com/en/api/data/) - Indexed EVM data API for transactions and ERC-20 transfers, with a TypeScript SDK.
