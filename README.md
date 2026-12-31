@@ -135,6 +135,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Space and Time](https://spaceandtime.io/) - Decentralized data warehouse with ZK-based Proof-of-SQL for verifiable queries.
 - [Tickerz](https://tickerz.com/docs) - Daily on-chain activity indexes (pump.fun launches on Solana, x402 paid calls on Base) with a free JSON API and an MCP server.
 - [TraderMarketCap](https://tradermarketcap.com/api) - Crypto market data API with prices, market caps and 24h volume for the top 500 or so coins, each market linked to its public source, over keyless REST and a hosted MCP server.
+- [TxGuard](https://txguard.app) - Multichain transaction simulation, EIP-712 signature screening and token and address risk data via REST and MCP.
 
 ## ETL Tools
 
