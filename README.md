@@ -120,7 +120,7 @@ Web3 data resources, tools, and APIs for blockchain developers, researchers, and
 - [Covalent](https://www.covalenthq.com/) - Historical datasets, Covalent Unified API: [goldrush API](https://goldrush.dev/).
 - [DeFi Incident Tracker](https://defisafetytools.com/incidents/) - Open dataset of DeFi security incidents and exploits: per-incident source links and loss figures, JSON/CSV downloads, weekly updates, Zenodo DOI. [GitHub](https://github.com/shmk586/defi-incident-tracker).
 - [DexPaprika](https://docs.dexpaprika.com/introduction) - DEX data API for pools, tokens, swaps and OHLCV across 35 chains, with SSE price streams and a hosted MCP server.
-- [Diaphano Data](https://diaphano.us/x402/) - Financial and market data API covering Polymarket vs Kalshi spreads, cross-DEX perpetual funding rates, DefiLlama stablecoin yields, and SEC Form 4/D filings via keyless REST preview, hosted MCP, and x402 USDC micropayments on Base.
+- [Diaphano Data](https://diaphano.us/x402/) - Prediction-market spreads, perpetual funding rates and DeFi yields via x402 and MCP, with a limited keyless REST preview.
 - [Femtos](https://femtos.xyz/) - Hyperliquid data API for HyperCore, HyperEVM and Elysium over REST, WebSocket, a Hyperliquid-compatible endpoint and a hosted MCP server.
 - [Hydromancer](https://hydromancer.xyz/) - Hyperliquid data API with REST and WebSocket access to fills, positions, liquidations and L2/L4 order books, plus a free historical archive (Reservoir).
 - [IsMarketUp](https://ismarketup.com/climate/embed) - Daily crypto market index from -4 to +4, with its full history in JSON and CSV over a keyless API, and an MCP server.
